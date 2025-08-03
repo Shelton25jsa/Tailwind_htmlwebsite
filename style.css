@@ -1,0 +1,247 @@
+a:hover,.navbaractive 
+{
+    color:#5f0099;
+    
+}
+
+.items.active 
+{
+    opacity:1;
+    /* animation:activeanim 1s linear2s */
+}
+
+.opennavbar 
+{
+    animation:opennav .8s linear 
+}
+
+@keyframes opennav  
+{
+    from 
+    {
+        transform:translateX(100%);
+        
+    }
+    to 
+    {
+        transform:translateX(0);
+        
+    }
+}
+
+.closenavbar 
+{
+    animation:closenav 1s linear 
+}
+
+@keyframes closenav  
+{
+    from 
+    {
+        transform:translateX(0);
+        
+    }
+    to 
+    {
+        transform:translateX(100%);
+        
+    }
+}
+
+
+ .items.nextanim 
+{
+    
+    transition:.5s ease;
+    animation:itemnext 2s  ease-in-out;
+    opacity:1 
+    
+    
+
+} 
+
+ @keyframes itemnext  
+{
+    from 
+    {
+        transform:translateX(-100%);
+        
+    }
+    to 
+    {
+        transform:translateX(0);
+        
+    }
+} 
+
+.carouselanimationnext 
+{
+    
+    
+    animation:sideslider 2s ease-in-out;
+    
+    
+}
+
+
+@keyframes sideslider 
+{
+    from 
+    {
+        transform:translateX(0);
+        
+    }
+    to 
+    {
+        transform:translateX(100%);
+        
+    }
+}
+
+.carouselanimationprev 
+{
+    
+    
+    animation:prevslider 2s ease-in-out;
+    
+    
+}
+
+
+@keyframes prevslider 
+{
+    from 
+    {
+        transform:translateX(0);
+        
+    }
+    to 
+    {
+        transform:translateX(-100%);
+        
+    }
+}
+
+
+/*image animation*/
+.appstore 
+{
+    animation:appanim 1s linear
+}
+
+@keyframes appanim 
+{
+    from 
+    {
+        transform:translateY(30px)
+    }
+    to 
+    {
+        transform:translateY(0);
+    }
+}
+
+
+/*image animation*/
+.playstore 
+{
+    transform:translateY(30px);
+    
+    animation:playanim 1s linear .1s forwards
+}
+
+@keyframes playanim 
+{
+    from 
+    {
+        transform:translateY(30px)
+    }
+    to 
+    {
+        transform:translateY(0);
+    }
+}
+
+
+
+.items 
+{
+    opacity:0;
+    
+}
+
+
+
+
+/*about section animation*/
+.slides 
+{
+    animation:slide 1.2s linear ;
+}
+
+@keyframes slide 
+{
+    from{
+        transform:translateY(30%)
+        
+        
+        
+    }
+    to {
+        transform:translateY(0)
+        
+    }
+}
+
+.sectionanim 
+{
+    transform:translateY(60px);
+    animation:sectionanimation 1.5s linear forwards;
+    animation-delay:calc( var(--position) / 10 * 2s )
+    
+}
+
+@keyframes sectionanimation 
+{
+    from{
+        transform:translateY(60px)
+        
+        
+        
+    }
+    to {
+        transform:translateY(0)
+        
+    } 
+}
+
+
+/*TEAM SECTION ANIMATION */
+
+.teamsectionanim 
+{
+    animation:teamsectionanimation 1s linear;
+    animation-delay:calc( var(--position) * 1s )
+}
+
+@keyframes teamsectionanimation 
+{
+    from{
+        transform:translateY(0)
+        
+        
+        
+        
+    }
+    to {
+        transform:translateY(-30px)
+        
+        
+    } 
+}
+
+.phoneanim 
+{
+    animation:appanim 1s linear
+}
+

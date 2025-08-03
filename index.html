@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    <title>Document</title>
+    <script>
+
+    </script>
+
+</head>
+
+<body class="">
+    <div id="over">
+
+        <div id="navbar"
+            class="fixed  w-full top-0 z-10 flex flex-row  h-18 text-white bg-linear-to-l from-[#7a60ff] to-[#cd9ffa] justify-around items-center overflow-hidden max-sm:justify-start   ">
+            <div class="max-sm:flex max-sm:justify-between max-sm:w-full">
+                <img id="img" src="./images/logo.png">
+                <button id="btn" onclick="shownav()" class="hidden max-sm:block max-sm:pr-4"><i id="responsivenav"
+                        class="fa fa-bars !text-2xl"></i></button>
+            </div>
+            <div class="navscroll flex gap-x-10 text-sm font-semibold uppercase   max-sm:hidden">
+                <a href="#home" class="home navbaractive">Home</a>
+                <a href="#about" class="about">About</a>
+                <a href="#features" class="features">Features</a>
+                <a href="#team" class="team">Team</a>
+                <a href="#testimonials" class="testimonials">Testimonials</a>
+                <a href="#faq" class="faq">FAQ</a>
+                <a href="#contact" class="contact">Contact</a>
+            </div>
+
+        </div>
+        <div id="mobilenav"
+            class="navscroll hidden fixed pt-18  text-2xl text-white h-screen w-full z-9 gap-y-4 flex flex-col pl-5 bg-linear-to-l from-[#7a60ff] to-[#cd9ffa]">
+            <a href="#home" onclick="shownav()" class="home navbaractive">Home</a>
+            <a href="#about" onclick="shownav()" class="about">About</a>
+            <a href="#features" onclick="shownav()" class="features">Features</a>
+            <a href="#team" onclick="shownav()" class="team">Team</a>
+            <a href="#testimonials" onclick="shownav()" class="testimonials">Testimonials</a>
+            <a href="#faq" onclick="shownav()" class="faq">FAQ</a>
+            <a href="#contact" onclick="shownav()" class="contact">Contact</a>
+        </div>
+
+        <div id="home"
+            class="scrolleffect h-screen w-full box-border  mt-18 pb-15 pt-20 flex flex-row bg-linear-to-l from-[#7a60ff] to-[#cd9ffa]  overflow-hidden max-sm:flex-col-reverse max-sm:h-auto ">
+            <div class="w-3/5 text-white flex flex-col gap-y-10  pt-10 pl-10 max-sm:w-full max-sm:px-5 ">
+                <div class="max-sm:w-4/5">
+                    <h2 class=" text-3xl font-bold font-sans max-sm:text-2xl max-sm:font-medium">Best App Website</h2>
+                    <h6 class="font-medium text-lg max-sm:text-base">This is the website you can see all details of the
+                        smartphone</h6>
+                </div>
+                <div class="w-3/5 max-sm:w-full">
+                    <p>Smartphones are defined by their advanced computing capabilities, which include internet
+                        connectivity
+                        and access to a wide range of applications.
+                        In developed countries, smartphones have largely replaced earlier mobile technologies, while in
+                        developing regions, they account for around 50% of all mobile phone usage.
+                    </p>
+
+                </div>
+                <div class="flex gap-x-10 pt-6 max-sm:w-full max-sm:gap-x-3">
+                    <img class="appstore rounded-lg max-sm:w-3/5 max-sm:h-15" src="./images/appstore.png">
+                    <img class="playstore rounded-lg max-sm:w-3/5 max-sm:h-15" src="./images/playstore.png">
+
+                </div>
+
+            </div>
+            <div id="img" class="w-2/5 flex justify-center max-sm:w-full  ">
+                <img class="max-sm:w:4/5 max-sm:h-90" src="./images/iphone-screen.png">
+            </div>
+
+        </div>
+        <div id="about" class="scrolleffect h-screen w-full pt-17   overflow-hidden max-sm:h-auto">
+            <div class=" flex flex-col w-full   items-center ">
+                <h3 class="font-bold text-3xl pb-10">About</h3>
+                <p class="text-[#818992] text-1xl  max-sm:pl-5"> App Light are defined by their advanced computing
+                    capabilities,which include internet connectivity
+                    and access</p>
+                <p class="text-[#818992] text-1xl max-sm:hidden"> to a wide range of applications in developed countries
+                </p>
+            </div>
+            <div id="about_sections" class="about_section flex  pt-30 max-sm:flex-col max-sm:pt-10 max-sm:gap-y-7">
+                <div class=" flex flex-col items-center w-2/6 max-sm:w-full ">
+                    <div
+                        class="h-34 w-34 bg-linear-to-l from-[#7a60ff] to-[#cd9ffa] rounded-full relative max-sm:h-40 max-sm:w-40">
+                        <i class="fa fa-life-ring absolute left-10.5 top-10 text-[#fff] !text-5xl max-sm:!text-7xl max-sm:left-11"
+                            aria-hidden="true"></i>
+                    </div>
+                    <div class="w-3/5 flex flex-col items-center max-sm:w-4/5">
+                        <h5 class="text-xl font-semibold pt-8 max-sm:pt-4 max-sm:text-2xl">Support</h5>
+                        <p class="text-[#818992] text-sm max-sm:pl-5 max-sm:text-base">App Light are defined by their
+                            most
+                            of advanced computing , which include internet connectivity
+                            and access</p>
+                    </div>
+
+                </div>
+                <div class=" flex flex-col items-center w-2/6 max-sm:w-full">
+                    <div
+                        class="h-34 w-34 bg-linear-to-l from-[#7a60ff] to-[#cd9ffa] rounded-full relative max-sm:h-40 max-sm:w-40">
+                        <i class="fa fa-mobile absolute left-12 top-9 text-[#fff] !text-5xl max-sm:!text-7xl max-sm:left-13"
+                            aria-hidden="true"></i>
+                    </div>
+                    <div class="w-3/5 flex flex-col items-center max-sm:w-4/5">
+                        <h5 class="text-xl font-semibold pt-8 max-sm:pt-4 max-sm:text-2xl">Cross Platform</h5>
+                        <p class="text-[#818992] text-sm max-sm:pl-5 max-sm:text-base">App Light are defined by their
+                            most
+                            of advanced computing , which include internet connectivity
+                            and access</p>
+                    </div>
+
+                </div>
+                <div class=" flex flex-col items-center w-2/6 max-sm:w-full">
+                    <div
+                        class="h-34 w-34 bg-linear-to-l from-[#7a60ff] to-[#cd9ffa] rounded-full relative max-sm:h-40 max-sm:w-40">
+                        <i class="fa fa-bolt absolute left-12 top-10 text-[#fff] !text-5xl max-sm:!text-7xl max-sm:left-11"
+                            aria-hidden="true"></i>
+                    </div>
+                    <div class="w-3/5 flex flex-col items-center max-sm:w-4/5">
+                        <h5 class="text-xl font-semibold pt-8 max-sm:pt-4 max-sm:text-2xl">Fast</h5>
+                        <p class="text-[#818992] text-sm max-sm:pl-5 max-sm:text-base">App Light are defined by their
+                            most
+                            of advanced computing , which include internet connectivity
+                            and access</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="flex justify-center pt-20 ">
+                <button
+                    class="rounded-2xl border-2 border-solid border-[#8e1efc] text-[#8e1efc] px-10 py-3 text-lg cursor-pointer hover:bg-[#8e1efc] hover:text-white  ">Learn
+                    More</button>
+            </div>
+
+
+        </div>
+        <div id="featureanim"
+            class="h-100 bg-[url(./images/video-bg.jpg)] bg-fixed bg-center bg-cover  mt-10 max-sm:overflow-hidden">
+            <div
+                class="h-full flex flex-col items-center justify-center bg-linear-to-l from-[rgba(122,96,255,0.9)] to-[rgba(205,159,250,0.9)]">
+
+                <h3 class="font-semibold text-4xl text-white ">Watch Now</h3>
+                <div class=" relative  bg-[#fff] rounded-full w-18 h-18 mt-5 cursor-pointer ">
+                    <i class="fa fa-play  text-[#8e1efc]  absolute left-7  top-5   " style="font-size:30px "></i>
+                </div>
+
+            </div>
+
+
+        </div>
+        <div id="features" class="scrolleffect pt-17 pb-10 overflow-hidden">
+            <div class=" flex flex-col w-full   items-center">
+                <h3 class="font-bold text-3xl pb-10">Features</h3>
+                <p clas="h-6 w-13 block bg-[#8e1efc]  border-2 border-solid border-[#8e1efc]"></p>
+                <p class="text-[#818992] text-1xl  max-sm:pl-5"> App Light are defined by their advanced computing
+                    capabilities,which include internet connectivity
+                    and access</p>
+                <p class="text-[#818992] text-1xl max-sm:hidden"> to a wide range of applications in developed countries
+                </p>
+            </div>
+            <div class="flex content-center px-20 pt-20 max-sm:flex-col max-sm:px-2">
+                <div
+                    class="w-2/6 flex flex-col gap-y-24 pt-10 max-sm:w-full max-sm:gap-y-15 max-sm:pb-15 max-sm:pt-2  ">
+                    <div style="--position:0"
+                        class="left_sections flex w-full justify-end max-sm:gap-x-4 max-sm:justify-center">
+                        <div class="w-3/5 ">
+                            <h4 class="font-semibold text-base pb-1 max-sm:text-xl">Fast Processing</h4>
+                            <p class="text-sm max-sm:text-base">App Light are defined by their most of advanced
+                                computing ,
+                                which include internet connectivity
+                                and access</p>
+                        </div>
+                        <div class="h-13 w-13 relative bg-white border-2 border-solid border-[#8e1efc] rounded-full ">
+                            <i class="fa fa-bolt text-[#8e1efc] absolute left-4 top-4 !text-xl max-sm:top-3"></i>
+                        </div>
+
+                    </div>
+                    <div style="--position:1"
+                        class="left_sections flex w-full justify-end max-sm:gap-x-4 max-sm:justify-center">
+                        <div class="w-3/5">
+                            <h4 class="font-semibold text-base max-sm:text-xl">Low Power Consuming</h4>
+                            <p class="text-sm max-sm:text-base">App Light are defined by their most of advanced
+                                computing ,
+                                which include internet connectivity
+                                and access</p>
+                        </div>
+                        <div class="h-13 w-13 relative bg-white border-2 border-solid border-[#8e1efc] rounded-full ">
+                            <i class="fa fa-battery-full text-[#8e1efc] absolute left-3.5 top-4"
+                                style="font-size:19px"></i>
+                        </div>
+
+                    </div>
+                    <div style="--position:2"
+                        class="left_sections flex w-full justify-end max-sm:gap-x-4 max-sm:justify-center">
+                        <div class="w-3/5">
+                            <h4 class="font-semibold text-base max-sm:text-xl">Wifi Compatibility</h4>
+                            <p class="text-sm max-sm:text-base">App Light are defined by their most of advanced
+                                computing ,
+                                which include internet connectivity
+                                and access</p>
+                        </div>
+                        <div class="h-13 w-13 relative bg-white border-2 border-solid border-[#8e1efc] rounded-full ">
+                            <i class="fa fa-wifi text-[#8e1efc] absolute left-3.5 top-4" style="font-size:19px"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="phone w-2/6 flex justify-center max-sm:w-full">
+                    <img src="./images/iphone-screen-with-shadow.png">
+                </div>
+                <div class="w-2/6 flex flex-col gap-y-24 pt-10 max-sm:w-full max-sm:gap-y-15 max-sm:pb-2 max-sm:pt-15">
+                    <div style="--position:0"
+                        class="left_sections flex w-full justify-start gap-x-5 max-sm:gap-x-4 max-sm:justify-center max-sm:flex-row-reverse">
+                        <div class="  h-13 w-13 relative bg-white border-2 border-solid border-[#8e1efc] rounded-full">
+                            <i class="fa fa-check-double text-[#8e1efc] absolute left-4 top-3 !text-xl max-sm:top-3"
+                                aria-hidden="true"></i>
+                        </div>
+                        <div class="w-3/5">
+                            <h4 class="font-semibold text-base max-sm:text-xl">Regular Updates</h4>
+                            <p class="text-sm max-sm:text-base">App Light are defined by their most of advanced
+                                computing ,
+                                which include internet connectivity
+                                and access</p>
+                        </div>
+                    </div>
+                    <div style="--position:1"
+                        class="left_sections flex w-full justify-start gap-x-5 max-sm:gap-x-4 max-sm:justify-center max-sm:flex-row-reverse">
+                        <div class="h-13 w-13 relative bg-white border-2 border-solid border-[#8e1efc] rounded-full ">
+                            <i class="fa fa-dollar-sign text-[#8e1efc] absolute left-5 top-3 !text-xl max-sm:top-3"></i>
+                        </div>
+                        <div class="w-3/5">
+                            <h4 class="font-semibold text-base max-sm:text-xl">Save Money</h4>
+                            <p class="text-sm max-sm:text-base">App Light are defined by their most of advanced
+                                computing ,
+                                which include internet connectivity
+                                and access</p>
+                        </div>
+                    </div>
+                    <div id="teamsection" style="--position:2"
+                        class="left_sections flex w-full justify-start gap-x-5 max-sm:gap-x-4 max-sm:justify-center max-sm:flex-row-reverse">
+                        <div class="h-13 w-13 relative bg-white border-2 border-solid border-[#8e1efc] rounded-full ">
+                            <i class="fa fa-hdd text-[#8e1efc] absolute left-4 top-3 !text-xl max-sm:top-3"></i>
+                        </div>
+                        <div class="w-3/5">
+                            <h4 class="font-semibold text-base max-sm:text-xl">Unlimited Storage</h4>
+                            <p class="text-sm max-sm:text-base">App Light are defined by their most of advanced
+                                computing ,
+                                which include internet connectivity
+                                and access</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <div id="team" class="scrolleffect pt-17 pb-25 overflow-hidden max-sm:pb-17">
+            <div class=" flex flex-col w-full  items-center">
+                <h3 class="font-bold text-3xl pb-10">Team</h3>
+                <p clas="h-6 w-13 block bg-[#8e1efc]  border-2 border-solid border-[#8e1efc]"></p>
+                <p class=" text-1xl text-[#818992]  max-sm:pl-5"> App Light are defined by their advanced computing
+                    capabilities,which include internet connectivity
+                    and access</p>
+                <p class="text-1xl text-[#818992] max-sm:hidden"> to a wide range of applications in developed countries
+                </p>
+            </div>
+            <div class="flex w-full pt-30 pb-10 max-sm:flex-col max-sm:pt-10 max-sm:gap-y-15">
+                <div style="--position:0" class="team_sections w-2/6 flex flex-col items-center max-sm:w-full">
+                    <img class="rounded-full w-60 h-60" src="./images/user1.jpg">
+                    <h4 class="text-purple-950 font-semibold text-lg">Brie Larson</h4>
+                    <p>Marketing Specialist</p>
+                </div>
+                <div style="--position:1" class="team_sections w-2/6  flex flex-col items-center max-sm:w-full">
+                    <img class="rounded-full w-60 h-60" src="./images/user2.jpg">
+                    <h4 class="text-purple-950 font-semibold text-lg">Brad Haddin</h4>
+                    <p>CEO & Founder</p>
+                </div>
+                <div style="--position:2" class="team_sections w-2/6 flex flex-col items-center max-sm:w-full">
+                    <img class="rounded-full w-60 h-60" src="./images/user3.jpg">
+                    <h4 class="text-purple-950 font-semibold text-lg">Justin Langer</h4>
+                    <p>Web Developer</p>
+                </div>
+            </div>
+        </div>
+        <div id="testimonials" class="scrolleffect py-17 bg-linear-to-l from-[#7a60ff] to-[#cd9ffa] overflow-hidden">
+            <div class=" flex flex-col w-full text-[#fff]  items-center">
+                <h3 class="font-bold text-3xl  pb-10">Testimonials</h3>
+                <p clas="h-6 w-13 block bg-[#8e1efc]  border-2 border-solid border-[#8e1efc]"></p>
+                <p class="text-1xl  max-sm:pl-5"> App Light are defined by their advanced computing capabilities,which
+                    include internet connectivity
+                    and access</p>
+                <p class="text-1xl max-sm:hidden"> to a wide range of applications in developed countries</p>
+            </div>
+            <div
+                class=" py-20  w-full flex justify-center items-center gap-x-5 max-sm:flex-col max-sm:items-center max-sm:gap-y-5 max-sm:overflow-hidden relative">
+                <!-- <button class="cursor-pointer max-sm:hidden" id="prev"><img src="./images/arrow-left.png"></button> -->
+                <div class=" w-1/2 h-40 bg-white   rounded-xl flex   relative  max-sm:w-9/10  overflow-hidden">
+                    <div class="slider flex  w-full h-full   overflow-hidden">
+
+                        <div id="carouselitem"
+                            class="w-full h-full flex gap-x-5 absolute inset-0  items-center pl-7 items active overflow-hidden ">
+                            <div class="w-1/4">
+                                <img class="rounded-full w-30 h-30" src="./images/user1.jpg">
+                            </div>
+                            <div class="w-3/4">
+                                <h4 class="text-purple-950 font-semibold text-lg">Brie Larson</h4>
+                                <p class="pb-10">Marketing Specialist</p>
+                                <p>App Light are defined by their advanced computing capabilities,which include internet
+                                    connectivity
+                                    and access</p>
+
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full flex gap-x-5 absolute inset-0  items-center pl-7 items overflow-hidden">
+                            <div class="w-1/4">
+                                <img class="rounded-full w-30 h-30" src="./images/user2.jpg">
+                            </div>
+                            <div class="w-3/4">
+                                <h4 class="text-purple-950 font-semibold text-lg">Brad Haddin</h4>
+                                <p class="pb-10">CEO & Founder</p>
+                                <p>App Light are defined by their advanced computing capabilities,which include internet
+                                    connectivity
+                                    and access</p>
+
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full flex gap-x-5 absolute inset-0  items-center pl-7 items overflow-hidden">
+                            <div class="w-1/4">
+                                <img class="rounded-full w-30 h-30" src="./images/user3.jpg">
+                            </div>
+                            <div class="w-3/4">
+                                <h4 class="text-purple-950 font-semibold text-lg">Justin Langer</h4>
+                                <p class="pb-10">Web Developer</p>
+                                <p>App Light are defined by their advanced computing capabilities,which include internet
+                                    connectivity
+                                    and access</p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="w-full absolute max-sm:static  top-1/2 flex justify-between max-sm:justify-center max-sm:gap-x-5">
+                    <button class="cursor-pointer absolute left-80 max-sm:static" id="prev"><img
+                            src="./images/arrow-left.png"></button>
+                    <button class="cursor-pointer absolute right-80 max-sm:static" id="next"><img
+                            src="./images/arrow-right.png"></button>
+
+                </div>
+                <!-- <button class="cursor-pointer max-sm:hidden" id="next"><img src="./images/arrow-right.png"></button> -->
+
+
+            </div>
+
+        </div>
+        <div id="faq" class="scrolleffect pt-17 pb-20 overflow-hidden">
+            <div class=" flex flex-col w-full   items-center">
+                <h3 class="font-bold text-3xl pb-10 max-sm:text-center">Frequently Asked Questions</h3>
+                <p clas="h-6 w-13 block bg-[#8e1efc]  border-2 border-solid border-[#8e1efc]"></p>
+                <p class="text-[#818992] text-1xl  max-sm:pl-5"> App Light are defined by their advanced computing
+                    capabilities,which include internet connectivity
+                    and access</p>
+                <p class="text-[#818992] text-1xl max-sm:hidden"> to a wide range of applications in developed countries
+                </p>
+            </div>
+            <div
+                class="grid grid-cols-2 gap-y-20 px-30 pt-30 w-full max-sm:grid-cols-1 max-sm:px-0 max-sm:gap-y-15 max-sm:pt-20">
+                <div class="w-4/6 ml-40 max-sm:w-9/10 max-sm:ml-0 max-sm:pl-5">
+                    <h4 class="text-xl font-normal">Nam tellus felis, dignissim quis dui ?</h4>
+                    <p class="text-[#818992]">Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit
+                        est,
+                        ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
+                </div>
+                <div class="w-4/6 ml-20 max-sm:w-9/10 max-sm:ml-0 max-sm:pl-5">
+                    <h4 class="text-xl font-normal">Mauris scelerisque, dui non faucibus vulputate ?</h4>
+                    <p class="text-[#818992]">Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit
+                        est,
+                        ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
+                </div>
+                <div class="w-4/6 ml-40 max-sm:w-9/10 max-sm:ml-0 max-sm:pl-5">
+                    <h4 class="text-xl font-normal">Nullam elit est, ultricies et tellus ac ?</h4>
+                    <p class="text-[#818992]">Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit
+                        est,
+                        ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
+                </div>
+                <div class="w-4/6 ml-20 max-sm:w-9/10 max-sm:ml-0 max-sm:pl-5">
+                    <h4 class="text-xl font-normal">Suspendisse fermentum placerat enim, at pellentesque augue elit est
+                        ?
+                    </h4>
+                    <p class="text-[#818992]">Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit
+                        est,
+                        ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
+                </div>
+                <div class="w-4/6 ml-40 max-sm:w-9/10 max-sm:ml-0 max-sm:pl-5">
+                    <h4 class="text-xl font-normal">Ut vestibulum euismod aliquet. Quisque nec malesuada nibh ?</h4>
+                    <p class="text-[#818992]">Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit
+                        est,
+                        ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
+                </div>
+                <div class="w-4/6 ml-20 max-sm:w-9/10 max-sm:ml-0 max-sm:pl-5">
+                    <h4 class="text-xl font-normal">Donec commodo dapibus congue ?</h4>
+                    <p class="text-[#818992]">Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit
+                        est,
+                        ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
+                </div>
+            </div>
+
+        </div>
+        <hr class="text-gray-300">
+        <div id="contact" class="scrolleffect pt-17 pb-25 overflow-hidden">
+            <div class=" flex flex-col w-full   items-center">
+                <h3 class="font-bold text-3xl pb-10">Contact us</h3>
+                <p clas="h-6 w-13 block bg-[#8e1efc]  border-2 border-solid border-[#8e1efc]"></p>
+                <p class="text-[#818992] text-1xl  max-sm:pl-5"> App Light are defined by their advanced computing
+                    capabilities,which include internet connectivity
+                    and access</p>
+                <p class="text-[#818992] text-1xl max-sm:hidden"> to a wide range of applications in developed countries
+                </p>
+            </div>
+            <div class="flex w-full pt-25 gap-x-10  px-40 max-sm:flex-col max-sm:px-0 max-sm:gap-y-15 max-sm:pt-15 ">
+                <div class="flex flex-col  gap-y-6 max-sm:px-3 ">
+                    <div class="flex gap-x-2 max-sm:flex-col max-sm:gap-y-5">
+                        <input class="w-90  pl-5 h-11  border-2 border-solid border-[#cac8c8] rounded-full " type="text"
+                            placeholder="Full Name">
+                        <input class="w-90 pl-5 h-11  border-2 border-solid border-[#cac8c8] rounded-full " type="email"
+                            placeholder="Email">
+                    </div>
+                    <div class=" flex flex-col gap-y-5">
+                        <input class="pl-5 h-11  border-2 border-solid border-[#cac8c8] rounded-full" type="text"
+                            placeholder="Subject">
+                        <textarea class="pl-5 pt-2 h-38 border-2 border-solid border-[#cac8c8] rounded-3xl resize-none"
+                            placeholder="Message"></textarea>
+                        <button
+                            class="bg-linear-to-l py-2 from-[#7a60ff] to-[#cd9ffa] rounded-full text-[#fff] max-sm:py-3 cursor-pointer">SUBMIT</button>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col text-[#fff] items-center justify-center w-75 h-86 mx-5 bg-linear-to-l py-2 rounded-2xl from-[#7a60ff] to-[#cd9ffa] max-sm:w-auto max-sm:px-3     ">
+                    <div class="flex flex-col gap-y-5">
+                        <div class="flex gap-x-5  ">
+                            <i class="fa fa-map-marker-alt pt-2" style="font-size:19px"></i>
+                            <div>
+                                <p>ADDRESS</p>
+                                <p>NEW DELHI,INDIA</p>
+                            </div>
+                        </div>
+                        <div class="flex  gap-x-5">
+                            <i class="fa fa-mobile pt-2" style="font-size:19px"></i>
+                            <div>
+                                <p>PHONE</p>
+                                <p>0000000000000</p>
+                            </div>
+                        </div>
+                        <div class="flex  gap-x-5">
+                            <i class="fa fa-envelope pt-2" style="font-size:19px"></i>
+                            <div>
+                                <p>E-MAIL</p>
+                                <p>INFO@DOMAIN.COM</p>
+                            </div>
+                        </div>
+                        <div class="flex  gap-x-5">
+                            <i class="fa fa-clock pt-2 " style="font-size:19px"></i>
+                            <div>
+                                <p>WORKING HOURS</p>
+                                <p>MON-FRI 9.00 AM TO</p>
+                                <p>5.00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div class=" pt-17 pb-20 bg-linear-to-l from-[#7a60ff] to-[#cd9ffa] overflow-hidden">
+            <div class="text-[#fff] flex flex-col w-full   items-center">
+                <h3 class="font-bold text-3xl pb-10">Download Our App</h3>
+                <p clas="h-6 w-13 block bg-[#8e1efc]  border-2 border-solid border-[#8e1efc]"></p>
+                <p class=" text-1xl  max-sm:pl-5"> App Light are defined by their advanced computing capabilities,which
+                    include internet connectivity
+                    and access</p>
+                <p class="text-1xl max-sm:hidden"> to a wide range of applications.In developed countries</p>
+            </div>
+            <div
+                class="py-20 flex gap-x-5 justify-center max-sm:flex-col  max-sm:items-center max-sm:gap-y-7 max-sm:py-0 max-sm:pt-20 max-sm:pb-10">
+                <img class="w-48 rounded-lg max-sm:w-60" src="./images/appstore.png ">
+                <img class="w-48 rounded-lg max-sm:w-60" src="./images/playstore.png">
+
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+
+        //NAVBAR STYLE
+
+        var nav = document.getElementById("navbar");
+        var navheight = nav.offsetHeight;
+        var about = document.getElementById("img");
+        var abouttop = about.offsetTop;//to check top for specific div
+        //var aboutheight=about.offsetHeight;//to check height for specific div
+        //var abouttop=about.getBoundingClientRect().top;//to check top for specific div
+        var AboutSection = document.getElementsByClassName("about_section");
+
+
+        var scrolldiv = document.querySelectorAll(".scrolleffect");
+        var navheading = document.querySelectorAll(".navscroll a");
+        var current = "";
+        var pagey = window.pageYOffset;
+        var leftsections = document.querySelectorAll(".left_sections");
+        var featureanim = document.getElementById("featureanim");
+        var featuretop = featureanim.offsetTop;
+        var teamsections = document.querySelectorAll(".team_sections");
+        var teamsectionsanim = document.getElementById("teamsection");
+        var teamtop = teamsectionsanim.offsetTop;
+        var phone = document.querySelector(".phone");
+
+
+
+        window.addEventListener('scroll', function () {
+            let y = window.scrollY// to check how much pixels we scroll
+
+            var navbar = document.getElementById("navbar");
+            //whenever we scroll the mouse than its navbar height this style will apply
+            if (y > navheight) {
+                document.getElementById("img").src = "./images/logo-black.png";
+                navbar.classList.remove("bg-linear-to-l", "text-white");
+                navbar.classList.add("bg-white", "text-black");
+            }
+            else {
+                document.getElementById("img").src = "./images/logo.png";
+                navbar.classList.remove("bg-white", "text-black");
+                navbar.classList.add("bg-linear-to-l", "text-white");
+
+
+            }
+
+
+            //ABOUT SECTION ANIMATION
+
+            if (y > abouttop) {
+                Array.from(AboutSection).forEach((element) => {
+                    element.classList.add("slides")
+                })
+            }
+
+            if (y > featuretop) {
+                Array.from(leftsections).forEach((sections) => {
+                    sections.classList.add("sectionanim")
+
+                })
+                phone.classList.add("phoneanim")
+
+            }
+
+            if (y > teamtop) {
+                Array.from(teamsections).forEach((teamsection) => {
+                    teamsection.classList.add("teamsectionanim")
+                })
+            }
+
+
+            //SCROLLING STYLE FOR  NAVBAR
+
+            scrolldiv.forEach((section) => {
+                console.log("section", section)
+                const sectiontop = section.offsetTop;
+                console.log("sectiontop", sectiontop)
+                if (pageYOffset >= sectiontop - navheight) {
+                    current = section.getAttribute("id");
+                    console.log("current", current)
+                }
+            })
+
+            navheading.forEach((nav) => {
+                nav.classList.remove("navbaractive")
+                if (nav.classList.contains(current)) {
+                    nav.classList.add("navbaractive")
+                }
+            })
+        });
+
+
+        //NAV 
+
+        var shownavbar = false;
+        function shownav() {
+            var navdropdown = document.getElementById("mobilenav");
+            var responsivenav = document.getElementById("responsivenav")
+            if (shownavbar == false) {
+                document.getElementById("mobilenav").style.display = "flex";
+                navdropdown.classList.remove("closenavbar");
+                navdropdown.classList.add("opennavbar");
+                responsivenav.classList.remove("fa", "fa-bars")
+                responsivenav.classList.add("fa", "fa-times")
+
+
+                document.getElementById("over").style.overflowY = "hidden";
+                document.getElementById("over").style.height = "100vh";
+                // document.getElementById("over").style.position="sticky"; 
+                shownavbar = true
+
+            }
+            else {
+                window.setTimeout(() => {
+                    document.getElementById("mobilenav").style.display = "none";
+
+                }, 1000)
+
+                navdropdown.classList.remove("opennavbar");
+                navdropdown.classList.add("closenavbar");
+                responsivenav.classList.remove("fa", "fa-times")
+                responsivenav.classList.add("fa", "fa-bars")
+                document.getElementById("over").style.overflowY = "scroll";
+                document.getElementById("over").style.height = "auto";
+                // document.getElementById("over").style.position="static";
+
+
+
+                shownavbar = false;
+            }
+
+        }
+
+
+        //CAROUSEL
+
+        var items = document.querySelectorAll(".items");
+        var prev = document.getElementById("prev");
+        var next = document.getElementById("next");
+        var slider = document.querySelector(".slider");
+        var itemslider = document.querySelector(".items").offsetWidth//to check width for specific div
+
+        let count = items.length;
+        let itemactive = 0;
+        let currentslide = 0;
+
+        next.onclick = function () {
+            itemactive = itemactive + 1;
+            if (itemactive >= count) {
+                itemactive = 0;
+
+            }
+            console.log("next")
+            
+            // nextslide(itemactive);
+            showcarousel(next)
+
+        }
+
+        prev.onclick = function () {
+            itemactive = itemactive - 1;
+            if (itemactive < 0) {
+                itemactive = count - 1;
+            }
+            console.log("prev");
+            showcarousel(prev);
+        }
+
+        function showcarousel(element) {
+            var nextbutton=document.getElementById("next");
+            
+            
+            let itemsactiveold = document.querySelector(".items.active");
+            var btnelement=element.getAttribute("id");
+            let nextanim = document.querySelector(".items.nextanim");
+            let itemcarouselnext = document.querySelector(".items.carouselanimationnext");
+            let prevanim = document.querySelector(".items.prevanim");
+            let itemcarouselprev = document.querySelector(".items.carouselanimationprev");
+            // var carouselitem = document.getElementById("carouselitem").offsetWidth;
+            console.log("btnelement", btnelement)
+            if(btnelement=="next")
+            {
+                nextbutton.disabled=true;
+                console.log("btnelementnext", btnelement)
+                if(itemcarouselprev)
+                {
+                    itemcarouselprev.classList.remove("carouselanimationprev");
+                    itemsactiveold.classList.remove("prevanim");
+                    
+                }
+                
+                if (itemcarouselnext == null) {
+                    items[itemactive - 1].classList.add("carouselanimationnext")
+                    if (nextanim) {
+                        itemsactiveold.classList.remove("nextanim");
+                    }
+                }
+                else {
+                    if (itemactive - 1 == -1) {
+                        itemcarouselnext.classList.remove("carouselanimationnext");
+                        items[2].classList.add("carouselanimationnext");
+                        if (nextanim) {
+                            itemsactiveold.classList.remove("nextanim");
+                        }
+                    }
+                    else {
+                        console.log("itemelse", items[itemactive - 1])
+                        itemcarouselnext.classList.remove("carouselanimationnext");
+                        items[itemactive - 1].classList.add("carouselanimationnext");
+                        if (nextanim) {
+                            itemsactiveold.classList.remove("nextanim");
+                        }
+                    }
+                }
+
+
+                window.setTimeout(() => {
+                    itemsactiveold.classList.remove("active");
+                },2000)
+                items[itemactive].classList.add("active");
+                if (nextanim == null) {
+                    items[itemactive].classList.add("nextanim");
+                }
+                else {
+                        itemsactiveold.classList.remove("nextanim");                
+                    items[itemactive].classList.add("nextanim");
+                }
+                console.log("itemactive", items[itemactive - 1])
+                setTimeout(()=>{
+                    nextbutton.disabled=false;
+
+                },2000)
+
+            }
+            else 
+            {
+                if(itemcarouselnext)
+                {
+                    itemcarouselnext.classList.remove("carouselanimationnext");
+                    itemsactiveold.classList.remove("nextanim");
+                    
+                }
+                
+                if (itemcarouselprev == null) {
+                    if(itemactive+1==3)
+                    {
+                        items[0].classList.add("carouselanimationprev")
+                        
+                    }
+                    else 
+                    {
+                        items[itemactive + 1].classList.add("carouselanimationprev")
+
+                    }
+                    
+                    if (prevanim) {
+                        itemsactiveold.classList.remove("prevanim");
+                    }
+                }
+                else 
+                {
+                    if(itemactive+1==3)
+                    {
+                        items[0].classList.add("carouselanimationprev")
+                        
+                    }
+                    else 
+                    {
+                        items[itemactive + 1].classList.add("carouselanimationprev")
+
+                    }
+
+                }
+
+            }
+
+
+        }
+            
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>
